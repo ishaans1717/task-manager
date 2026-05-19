@@ -3,6 +3,7 @@ package com.taskapi.task_manager;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
@@ -14,7 +15,7 @@ import java.time.LocalDateTime;
 public class TaskEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-
+    @EqualsAndHashCode.Include
     private Long id;
     @Column(nullable = false)
     private String tasksName;

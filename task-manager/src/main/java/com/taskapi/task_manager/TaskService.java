@@ -33,7 +33,7 @@ public class TaskService {
 
     public TaskEntity updateTask(Long id, TaskEntity updated) {
         TaskEntity task = getTaskById(id);
-        task.setTitle(updated.getTitle());
+        task.setTasksName(updated.getTasksName());
         task.setDescription(updated.getDescription());
         task.setCompleted(updated.isCompleted());
         return taskRepository.save(task);
